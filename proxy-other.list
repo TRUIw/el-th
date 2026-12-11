@@ -1,0 +1,212 @@
+# NAME: Other
+# AUTHOR: trui
+# REPO:
+# Created: 27.08.2025
+# DOMAIN-SUFFIX: 00
+# TOTAL: 00
+#
+# Network
+DOMAIN-SUFFIX,dns.geohide.ru
+DOMAIN-SUFFIX,www.nodeseek.com
+DOMAIN-SUFFIX,dns.quic.best
+DOMAIN-SUFFIX,desec.io
+DOMAIN-SUFFIX,jsdelivr.net
+DOMAIN-SUFFIX,openrung.org
+DOMAIN-SUFFIX,wasmer.io
+DOMAIN-SUFFIX,dashboard.wasmer.io
+DOMAIN-SUFFIX,naiyous.com
+DOMAIN-SUFFIX,databricks.com
+DOMAIN-SUFFIX,databricksapps.com
+DOMAIN-SUFFIX,arkoselabs.com
+# DOMAIN-SUFFIX,freesocks.org
+# Yunohost
+# DOMAIN-SUFFIX,debian.org
+# DOMAIN-SUFFIX,sury.org
+# DOMAIN-SUFFIX,yarnpkg.com
+# DOMAIN-SUFFIX,yunohost.org
+# DOMAIN-SUFFIX,fastlydns.net
+# DOMAIN-SUFFIX,get.k3s.io
+# DOMAIN-SUFFIX,media5.cdnbase.com
+# Matrix
+DOMAIN-SUFFIX,matrix-client.matrix.org
+DOMAIN-SUFFIX,matrix.org
+DOMAIN-SUFFIX,matrix.to
+DOMAIN-SUFFIX,packages.matrix.org
+DOMAIN-SUFFIX,vector.im
+# Сloudflare
+DOMAIN,gateway.ai.cloudflare.com
+DOMAIN-SUFFIX,speed.cloudflare.com
+# AI
+DOMAIN-SUFFIX,kimi.ai
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,moonshot.cn
+DOMAIN-SUFFIX,anymodel.org
+DOMAIN-SUFFIX,sandbase.ai
+DOMAIN,7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe
+DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,qoder.com
+DOMAIN-SUFFIX,qoder.sh
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,opentext.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,sora.chatgpt.com
+DOMAIN-SUFFIX,sora-cdn.oaistatic.com
+DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lmarena.ai
+DOMAIN-SUFFIX,app.crixet.com
+DOMAIN-SUFFIX,comfy.org
+DOMAIN-SUFFIX,affinity.serif.com
+DOMAIN-SUFFIX,affinity.studio
+DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,codewhisperer.us-east-1.amazonaws.com
+DOMAIN-SUFFIX,q.us-east-1.amazonaws.com
+DOMAIN-SUFFIX,artificialanalysis.ai
+DOMAIN-SUFFIX,kilocode.ai
+DOMAIN-SUFFIX,www.dola.com
+DOMAIN-SUFFIX,byteplus.com
+DOMAIN-SUFFIX,bytepluses.com
+DOMAIN-SUFFIX,bytepluscdn.com
+DOMAIN-SUFFIX,byteplusbiz.com
+DOMAIN-SUFFIX,bpim-live.tos-s3-ap-southeast-1.volces.com
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN,open-vsx.org
+DOMAIN,context7.com
+DOMAIN-SUFFIX,z.ai
+DOMAIN-SUFFIX,dreamina.capcut.com
+DOMAIN-SUFFIX,capcutstatic.com
+DOMAIN-SUFFIX,capcutapi.com
+DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,roboneo.com
+DOMAIN-SUFFIX,roboneo-public.meitudata.com
+DOMAIN-SUFFIX,ai-engine-gateway-roboneo.meitu.com
+DOMAIN-SUFFIX,roboneo-private.meitudata.com
+DOMAIN-SUFFIX,hailuoai.video
+DOMAIN-SUFFIX,www.genspark.ai
+DOMAIN-SUFFIX,www.deepl.com
+DOMAIN-SUFFIX,deepl.com
+# Claude_AI_plus
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,launchdarkly.com
+# CODING
+DOMAIN-SUFFIX,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
+DOMAIN-SUFFIX,registry-1.docker.io
+DOMAIN-SUFFIX,docker.io
+DOMAIN-SUFFIX,unity.com
+DOMAIN-SUFFIX,unity3d.com
+DOMAIN-SUFFIX,pytorch.org
+## GAMES
+# Mechabellum
+DOMAIN-SUFFIX,gaming-sdk.com
+DOMAIN-SUFFIX,d3cyy8d63arovd.cloudfront.net
+# MUSIC
+DOMAIN-SUFFIX,soundcloud.com
+DOMAIN-SUFFIX,sndcdn.com
+DOMAIN-SUFFIX,p-cdn.us
+# MEDIA
+#DOMAIN-SUFFIX,bylampa.online
+#DOMAIN-SUFFIX,image.tmdb.org
+#DOMAIN-SUFFIX,api.themoviedb.org
+#DOMAIN-SUFFIX,www.themoviedb.org
+#DOMAIN-SUFFIX,themoviedb.org
+#DOMAIN-SUFFIX,tmdb.org
+#DOMAIN-SUFFIX,api.tmdb.org
+#DOMAIN-SUFFIX,tmdb-image-prod.b-cdn.net
+#DOMAIN-SUFFIX,tmdb-web-image-prod.b-cdn.net
+#DOMAIN-SUFFIX,media.themoviedb.org
+#DOMAIN-SUFFIX,fastpic.org
+# YOUTUBE
+DOMAIN-SUFFIX,nhacmp3youtube.com
+# TORRENTS
+DOMAIN-SUFFIX,allbookerka.org
+DOMAIN-SUFFIX,fast-torrent.ru
+# FORUMS
+DOMAIN-SUFFIX,zerolab.net
+DOMAIN-SUFFIX,habr.com
+DOMAIN-SUFFIX,4pda.to
+# TESTS
+DOMAIN-SUFFIX,browserleaks.com
+DOMAIN-SUFFIX,www.cpu-monkey.com
+DOMAIN-SUFFIX,cpu-monkey.com
+DOMAIN-SUFFIX,ipleak.net
+DOMAIN-SUFFIX,controld.com
+DOMAIN-SUFFIX,lg.ekacod.ru
+# SOCIAL
+DOMAIN-SUFFIX,truthsocial.com
+DOMAIN-SUFFIX,static-assets-1.truthsocial.com
+# Realme
+# DOMAIN-SUFFIX,realme.com
+# DOMAIN-SUFFIX,realme.net
+DOMAIN-SUFFIX,heytapmobile.com
+DOMAIN-SUFFIX,allawntech.com
+# DOMAIN-SUFFIX,heytapimg.com
+# DOMAIN-SUFFIX,heytapmobi.com
+# DOMAIN-SUFFIX,snapchat.com
+# DOMAIN-SUFFIX,bitmoji.com
+# OTHER
+DOMAIN-SUFFIX,guilded.gg
+DOMAIN-SUFFIX,canva.com
+DOMAIN-SUFFIX,intel.com
+DOMAIN-SUFFIX,dell.com
+DOMAIN-SUFFIX,builds.parsec.app
+DOMAIN-SUFFIX,dyson.com
+DOMAIN-SUFFIX,dyson.fr
+DOMAIN-SUFFIX,files.fm
+DOMAIN-SUFFIX,tp-link.com
+DOMAIN-SUFFIX,bwa.to
+DOMAIN-SUFFIX,rootu.top
+DOMAIN-SUFFIX,duckdns.org
+DOMAIN-SUFFIX,lcw.com
+DOMAIN-SUFFIX,realfavicongenerator.net
+DOMAIN-SUFFIX,nibba.trade
+DOMAIN-SUFFIX,playfabapi.com
+DOMAIN-SUFFIX,anyclub.org
+DOMAIN-SUFFIX,maxvol.pro
+DOMAIN-SUFFIX,dler.org
+DOMAIN-SUFFIX,moack.co.kr
+DOMAIN-SUFFIX,nyaatracker.com
+DOMAIN-SUFFIX,webmin.com
+DOMAIN-SUFFIX,big.oisd.nl
+DOMAIN-SUFFIX,docs.mau.fi
+DOMAIN-SUFFIX,openaq.org
+DOMAIN-SUFFIX,msi.com
+DOMAIN-SUFFIX,www.msi.com
+DOMAIN-SUFFIX,ru.msi.com
+DOMAIN-SUFFIX,www.1024tera.com
+DOMAIN-SUFFIX,conversejs.org
+DOMAIN-SUFFIX,zed.brimdata.io
+DOMAIN-SUFFIX,cloud.zed.dev
+DOMAIN-SUFFIX,api.z.ai
+DOMAIN-SUFFIX,signup.cloud.oracle.com
+DOMAIN-SUFFIX,returnyoutubedislikeapi.com
+DOMAIN-SUFFIX,hp.com
+DOMAIN-SUFFIX,naps2.com
+DOMAIN-SUFFIX,speedtest.tele2.net
+DOMAIN-SUFFIX,ru-board.com
+DOMAIN-SUFFIX,www.mp3tag.de
+DOMAIN-SUFFIX,mobatek.net
+DOMAIN-SUFFIX,www.kryptex.com
+DOMAIN-SUFFIX,mixamo.com
+DOMAIN-SUFFIX,d2z4fokrw4vfz7.cloudfront.net
+DOMAIN-SUFFIX,mitas.co.hu
+DOMAIN-SUFFIX,briviga-sport.com
+DOMAIN-SUFFIX,banggood.in
+DOMAIN-SUFFIX,banggood.com
+DOMAIN-SUFFIX,aliexpress.us
+DOMAIN-SUFFIX,euqs.shein.com
+DOMAIN-SUFFIX,shein.com.co
+DOMAIN-SUFFIX,shein.com
+DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,openwrt.org
+DOMAIN-SUFFIX,www.virustotal.com
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,dns-conf-ui.vercel.app
+DOMAIN-SUFFIX,www.freedidi.com
+DOMAIN-SUFFIX,www.baipiao.eu.org
+DOMAIN-SUFFIX,bestcf.pages.dev
+DOMAIN-SUFFIX,radarhub.top
+# DOMAIN-SUFFIX,www.oracle.com
+# DOMAIN-SUFFIX,signup.cloud.oracle.com
